@@ -1,0 +1,216 @@
+body {
+  box-sizing: border-box;
+  background-color: #3a3837;
+  margin: 0;
+}
+
+.favicon {
+  height: 50px;
+  height: 50px;
+  border-radius: 40px;
+}
+
+@font-face {
+  font-family: "Akaya Telivigala";
+  src: url("./fonts/akaya-telivigala-v28-latin-regular.woff2");
+}
+
+.logo-africans {
+  font-family: "Akaya Telivigala";
+  font-size: 40px;
+  color: black;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.481);
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  background-color: #cc7f55;
+}
+
+nav {
+  display: flex;
+  max-width: 1440px;
+  width: 100%;
+}
+
+.nav-contain {
+  display: flex;
+  gap: 5px;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+p {
+  color: rgb(238, 232, 232);
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.flag-section {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding-left: 36px;
+  padding-right: 36px;
+  padding-bottom: 200px;
+  text-align: center;
+}
+
+.flag-section p {
+  text-align: center;
+}
+
+.flag-table {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  justify-items: center;
+}
+
+.flag {
+  height: 200px;
+  width: 100%;
+  max-width: 200px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition:
+  box-shadow 0.3s ease,
+  transform 0.3s ease;
+}
+
+.flag:hover {
+  box-shadow: 8px 8px 8px rgba(243, 243, 241, 0.8);
+  transform: scale(1.03);
+}
+
+footer {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  background-color: #cc7f55;
+  position: fixed;
+  bottom: 0;
+  padding: 16px;
+}
+
+.footer-contain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 1440px;
+}
+
+.footer-contain p {
+  font-size: 16px;
+  color: black;
+}
+
+.footer-contain img {
+  height: 50px;
+  width: 80px;
+  border-radius: 40px;
+  object-fit: cover;
+}
+
+.overlay-background {
+  display: flex;
+  position: fixed;
+  top: 0;
+  background-color: rgba(65, 131, 51, 0.6);
+  height: 100%;
+  width: 100%;
+  z-index: 999; 
+  perspective: 100px;
+}
+
+.pop-up {
+  position: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: clamp(300px, 80vw, 600px);
+  height: 500px;
+  background: lab(24.87% 1.59 4.05);
+  border-radius: 15px;
+  z-index: 999;
+  padding: 5px; 
+}
+
+.button {
+    background-color: #be5922;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.positioning-close-btn {
+    display: flex;
+    justify-content: right;
+}
+
+.positioning-left-right-btn {
+    display: flex;
+    justify-content: space-between;
+}
+
+.img-container {
+  position: relative;
+  display: flex;
+    height: 60%;
+    border-radius: 15px;
+    perspective: 1000px;
+}
+
+.picture {
+  align-items: center;
+  height: 100%;
+  width: clamp(300px, 80vw, 600px);
+  border-radius: 15px;
+  transform-origin: center center;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.description-txt {
+  position: absolute;
+  z-index: 2;
+}
+
+.positioning-all-buttons {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    height: 100%;
+}
+
+.d-none {
+  display: none;
+}
+
+.popup-title {
+  color: beige;
+  text-align: center;
+  margin-block-start: 0;
+  margin-block-end: 0;
+}
+
+@keyframes flipAndHide {
+    0% { transform: rotateY(0deg); opacity: 1; }
+    100% { transform: rotateY(180deg); opacity: 0; }
+}
+
+.flip-and-hide {
+  animation: flipAndHide 1s ease-in-out;
+}

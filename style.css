@@ -145,7 +145,7 @@ footer {
   background: lab(24.87% 1.59 4.05);
   border-radius: 15px;
   z-index: 999;
-  padding: 5px; 
+  padding: 10px; 
 }
 
 .button {
@@ -167,9 +167,10 @@ footer {
 .img-container {
   position: relative;
   display: flex;
-    height: 60%;
-    border-radius: 15px;
-    perspective: 1000px;
+  height: 60%;
+  border-radius: 15px;
+  perspective: 1000px;
+  padding: 10px;
 }
 
 .picture {
@@ -184,7 +185,17 @@ footer {
 
 .description-txt {
   position: absolute;
+  font-size: 20px;
+  color: #be5922;
   z-index: 2;
+  line-height: 1.6;
+  margin-block-start: 20px;
+  margin-block-end: 20em;
+  text-align: center;
+  overflow-y: auto; 
+  scrollbar-width: none;  
+  max-height: 200px;
+  
 }
 
 .positioning-all-buttons {
@@ -200,7 +211,7 @@ footer {
 }
 
 .popup-title {
-  color: beige;
+  color: #be5922;
   text-align: center;
   margin-block-start: 0;
   margin-block-end: 0;
